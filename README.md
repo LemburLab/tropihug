@@ -103,13 +103,16 @@ The reserve form (`main.js`) validates email client-side, stores reservations in
 tropihug/
 ├── index.html             # Landing page — 16 sections, semantic HTML5
 ├── thank-you.html         # Post-reserve: queue position + referral share loop
-├── styles.css             # Design tokens + all styling (~780 lines, no framework)
+├── styles.css             # Design tokens + all styling (~820 lines, no framework)
 ├── main.js                # Motion.dev reveals, nav, swatches, form (progressive)
-├── assets/                # Self-hosted images (hero, covers, product, gallery)
+├── assets/                # Self-hosted images (hero, covers, product, gallery) and videos
 ├── docs/
 │   ├── preview-hero.jpg   # Above-the-fold capture
 │   ├── preview-full.jpg   # Full-page capture
 │   └── design-reference/  # Original Google Stitch export (v0 provenance)
+├── tools/                 # build-pages.mjs (Pages build), higgsfield.mjs CLI + media manifests
+├── examples/index.ts      # Higgsfield SDK Seedance 2.5 example
+├── package.json           # build:pages, higgsfield:seedance (Node 22.6+)
 ├── AGENTS.md              # How this was built — human × AI process log
 ├── LICENSE                # MIT
 └── README.md
